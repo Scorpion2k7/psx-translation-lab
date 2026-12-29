@@ -68,7 +68,7 @@ function project(id){
 function notFound(){return head(t("notFound"),t("notFoundText"))+'<a class="button" href="#/">'+t("home")+'</a>';}
 function toolPage(){return head(t("tools"),t("toolsSub"))+'<div class="tool-list">'+(data.tools.map(item=>'<article class="panel tool-item"><h2>'+escape(item.title)+'</h2><p>'+escape(tr(item.summary))+'</p>'+downloadList(item)+'</article>').join("")||'<p>'+t("noTools")+'</p>')+'</div>';}
 function guides(){return head(t("guides"),t("guidesSub"))+'<div class="stack">'+data.guides.map(g=>'<article class="guide"><h2>'+escape(tr(g.title))+'</h2><ol>'+tr(g.steps).map(s=>'<li>'+escape(s)+'</li>').join("")+'</ol></article>').join("")+'</div>';}
-function isLanding(page){return page==="home" && data?.site?.comingSoon!==false;}
+function isLanding(page){return page==="home" && document.documentElement.dataset?.preview!=="true" && data?.site?.comingSoon!==false;}
 function comingSoon(){
  return '<section class="hero coming-soon"><div class="hero-copy"><div class="kicker">PSX Translation Lab</div><h1>'+(lang==="it"?'Sito in <span>preparazione.</span>':'Website <span>coming soon.</span>')+'</h1><p>'+(lang==="it"?'Stiamo lavorando a un nuovo spazio dedicato alle traduzioni amatoriali e agli strumenti per la prima PlayStation. A presto!':'We’re preparing a new home for fan translations and tools for the original PlayStation. See you soon!')+'</p></div><div class="hero-art" aria-hidden="true"><div class="disc"><span class="disc-label">PSX LAB</span><span class="disc-label bottom">FAN TRANSLATIONS</span></div></div></section>';
 }

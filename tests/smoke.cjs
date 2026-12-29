@@ -26,6 +26,11 @@ assert.equal((get("#content").innerHTML.match(/class="project-card"/g)||[]).leng
 assert.equal(get("#navigation").hidden,false);
 assert.equal(get("#footer-links").hidden,false);
 run("data.site.comingSoon=true;render()");
+run("document.documentElement.dataset={preview:'true'};render()");
+assert.equal((get("#content").innerHTML.match(/class="project-card"/g)||[]).length,6);
+assert.equal(get("#navigation").hidden,false);
+run("document.documentElement.dataset={};render()");
+assert.equal(get("#navigation").hidden,true);
 for(const lang of ["it","en"]){
  run("lang="+JSON.stringify(lang));
  for(const page of ["catalog","projects","news","tools","guides"]){
