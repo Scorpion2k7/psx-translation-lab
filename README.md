@@ -25,3 +25,5 @@ Non è incluso alcun workflow di pubblicazione automatica; l'attivazione di Page
 ## Modalità sito in preparazione
 
 Il valore `site.comingSoon` in `data/catalog.json` è impostato a `true`: la homepage pubblica non mostra i link alle sezioni. Le pagine restano accessibili tramite indirizzi diretti come `#/catalog`, `#/news`, `#/tools`, `#/guides` e `#/project/devilman`. Su queste pagine il menu è disponibile per facilitare i test. Non è un sistema di autenticazione: repository, sorgenti e pagine sono pubblici. Il meta tag robots `noindex, nofollow` in `index.html` chiede ai motori di ricerca di non indicizzare il sito durante la preparazione, ma non ne limita l'accesso. Per il lancio pubblico impostare `site.comingSoon` a `false` e rimuovere il meta tag robots.
+
+Per evitare versioni miste in cache, aggiornare il parametro `v` di CSS, JS e catalogo quando i file cambiano. In caso di cache della homepage, visitare `?v=20261229-02` o ricaricare forzatamente con Ctrl+F5.
