@@ -28,6 +28,6 @@ Il valore `site.comingSoon` in `data/catalog.json` è impostato a `true`: la hom
 
 Per evitare versioni miste in cache, aggiornare il parametro `v` di CSS, JS e catalogo quando i file cambiano. In caso di cache della homepage, visitare `?v=20261229-02` o ricaricare forzatamente con Ctrl+F5.
 
-## Confronto grafico v2
+## Anteprima di sviluppo
 
-Il branch `backup-modern-v1` conserva il sito originale alla revisione precedente alle nuove anteprime. La homepage pubblica `index.html` resta provvisoria; le due anteprime complete, non collegate dalla homepage, sono `preview-modern.html` e `preview-retro.html`. Entrambe condividono `assets/app.js` e `data/catalog.json`; la seconda aggiunge il foglio `assets/retro-v2.css`. La modalità anteprima è pubblica per chi conosce l'URL; non è autenticazione. Per scegliere il tema retro dopo revisione, aggiungere quel foglio di stile alla homepage definitiva, senza modificare il catalogo. Non impostare `site.comingSoon` a false prima del lancio.
+Il tema Modern Dark V1 è quello scelto per il sito. Il branch `backup-modern-v1` conserva la revisione originale. `preview-modern.html` permette di navigare tutte le sezioni mentre la homepage pubblica rimane in preparazione. L'anteprima non è collegata dalla homepage, ma è accessibile a chi ne conosce l'URL; non è protetta da autenticazione.
