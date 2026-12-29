@@ -68,18 +68,24 @@ function project(id){
 function notFound(){return head(t("notFound"),t("notFoundText"))+'<a class="button" href="#/">'+t("home")+'</a>';}
 function toolPage(){return head(t("tools"),t("toolsSub"))+'<div class="tool-list">'+(data.tools.map(item=>'<article class="panel tool-item"><h2>'+escape(item.title)+'</h2><p>'+escape(tr(item.summary))+'</p>'+downloadList(item)+'</article>').join("")||'<p>'+t("noTools")+'</p>')+'</div>';}
 function guides(){return head(t("guides"),t("guidesSub"))+'<div class="stack">'+data.guides.map(g=>'<article class="guide"><h2>'+escape(tr(g.title))+'</h2><ol>'+tr(g.steps).map(s=>'<li>'+escape(s)+'</li>').join("")+'</ol></article>').join("")+'</div>';}
+function isLanding(page){return page==="home" && data?.site?.comingSoon!==false;}
+function comingSoon(){
+ return '<section class="hero coming-soon"><div class="hero-copy"><div class="kicker">PSX Translation Lab</div><h1>'+(lang==="it"?'Sito in <span>preparazione.</span>':'Website <span>coming soon.</span>')+'</h1><p>'+(lang==="it"?'Stiamo lavorando a un nuovo spazio dedicato alle traduzioni amatoriali e agli strumenti per la prima PlayStation. A presto!':'We’re preparing a new home for fan translations and tools for the original PlayStation. See you soon!')+'</p></div><div class="hero-art" aria-hidden="true"><div class="disc"><span class="disc-label">PSX LAB</span><span class="disc-label bottom">FAN TRANSLATIONS</span></div></div></section>';
+}
 function updateChrome(page){
  document.documentElement.lang=lang;
  $("#navigation").setAttribute("aria-label",t("nav"));
- $("#navigation").innerHTML=routes.map(([k,href])=>'<a href="'+href+'"'+(page===k||page==="project"&&k==="catalog"?' aria-current="page"':"")+'>'+t(k)+'</a>').join("");
+ const landing=isLanding(page)||!data;
+ $("#navigation").hidden=landing;$("#footer-links").hidden=landing;
+ $("#navigation").innerHTML=landing?"":routes.map(([k,href])=>'<a href="'+href+'"'+(page===k||page==="project"&&k==="catalog"?' aria-current="page"':"")+'>'+t(k)+'</a>').join("");
  $("#skip").textContent=t("skip");$("#footer-note").textContent=t("footer");$("#footer-guide").textContent=t("guides");
  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));
 }
 function render(){
  const [page="home",id]=route();updateChrome(page);
- if(!data)return;
+ if(!data){if(page==="home")$("#content").innerHTML=comingSoon();return;}
  const views={home,news:()=>head(t("news"),t("newsSub"))+'<div class="stack">'+(newsList().map(newsItem).join("")||'<p>'+t("noNews")+'</p>')+'</div>',catalog:()=>catalog("catalog"),projects:()=>catalog("projects"),tools:toolPage,guides,project:()=>project(id)};
- $("#content").innerHTML=Object.hasOwn(views,page)?views[page]():notFound();
+ $("#content").innerHTML=isLanding(page)?comingSoon():Object.hasOwn(views,page)?views[page]():notFound();
  const p=page==="project"?data.projects.find(x=>x.id===id):null;
  document.title=(page==="home"?"":(p?.title||t(page))+" | ")+"PSX Translation Lab";
  if(page==="catalog"||page==="projects"){
@@ -93,4 +99,4 @@ document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",(
 $("#skip").addEventListener("click",e=>{e.preventDefault();$("#content").focus();});
 window.addEventListener("hashchange",()=>{render();window.scrollTo(0,0);$("#content").focus({preventScroll:true});});
 updateChrome(route()[0]||"home");
-fetch("data/catalog.json").then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(json=>{data=json;render();}).catch(error=>{console.error(error);$("#content").innerHTML=head(t("error"),t("loadError"));});
+fetch("data/catalog.json").then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(json=>{data=json;render();}).catch(error=>{console.error(error);if(route()[0] && route()[0]!=="home")$("#content").innerHTML=head(t("error"),t("loadError"));else $("#content").innerHTML=comingSoon();});

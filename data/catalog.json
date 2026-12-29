@@ -1,4 +1,7 @@
 {
+  "site": {
+    "comingSoon": true
+  },
   "projects": [
     {
       "id": "aconcagua",

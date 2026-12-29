@@ -14,12 +14,24 @@ const run=s=>vm.runInContext(s,context);
 run("data=fixture;render()");
 assert.equal(data.projects.length,14);
 assert.equal(new Set(data.projects.map(p=>p.id)).size,data.projects.length);
+assert.match(get("#content").innerHTML,/Sito in <span>preparazione/);
+assert.doesNotMatch(get("#content").innerHTML,/<a\s/);
+assert.equal(get("#navigation").innerHTML,"");
+assert.equal(get("#navigation").hidden,true);
+assert.equal(get("#footer-links").hidden,true);
+run("lang='en';render()");
+assert.match(get("#content").innerHTML,/Website <span>coming soon/);
+run("data.site.comingSoon=false;render()");
 assert.equal((get("#content").innerHTML.match(/class="project-card"/g)||[]).length,6);
+assert.equal(get("#navigation").hidden,false);
+assert.equal(get("#footer-links").hidden,false);
+run("data.site.comingSoon=true;render()");
 for(const lang of ["it","en"]){
  run("lang="+JSON.stringify(lang));
  for(const page of ["catalog","projects","news","tools","guides"]){
   run("location.hash='#/"+page+"';render()");
   assert.match(get("#content").innerHTML,/<h1>/);
+  assert.equal(get("#navigation").hidden,false);
  }
  for(const p of data.projects){
   run("location.hash="+JSON.stringify("#/project/"+p.id)+";render()");

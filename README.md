@@ -21,3 +21,7 @@ Dalla cartella del repository: `python -m http.server 8000`, poi aprire http://l
 Solo dopo approvazione del proprietario, aprire **Settings → Pages**, scegliere **Deploy from a branch**, **main** e **/ (root)**, quindi salvare. I percorsi relativi sono compatibili con il prefisso /psx-translation-lab/ e la navigazione hash funziona anche aggiornando una scheda direttamente.
 
 Non è incluso alcun workflow di pubblicazione automatica; l'attivazione di Pages resta una decisione separata. Il catalogo iniziale indica progetti in sviluppo, senza percentuali o versioni della patch non confermate.
+
+## Modalità sito in preparazione
+
+Il valore `site.comingSoon` in `data/catalog.json` è impostato a `true`: la homepage pubblica non mostra i link alle sezioni. Le pagine restano accessibili tramite indirizzi diretti come `#/catalog`, `#/news`, `#/tools`, `#/guides` e `#/project/devilman`. Su queste pagine il menu è disponibile per facilitare i test. Non è un sistema di autenticazione: repository, sorgenti e pagine sono pubblici. Il meta tag robots `noindex, nofollow` in `index.html` chiede ai motori di ricerca di non indicizzare il sito durante la preparazione, ma non ne limita l'accesso. Per il lancio pubblico impostare `site.comingSoon` a `false` e rimuovere il meta tag robots.
