@@ -1,0 +1,43 @@
+// Run from the repository root: node tests/smoke.cjs
+const assert=require("node:assert/strict");
+const vm=require("node:vm");
+const fs=require("node:fs");
+const path=require("node:path");
+const root=path.resolve(__dirname,"..");
+const data=JSON.parse(fs.readFileSync(path.join(root,"data/catalog.json"),"utf8"));
+const nodes=new Map();
+const get=s=>{if(!nodes.has(s))nodes.set(s,{innerHTML:"",textContent:"",setAttribute(){},addEventListener(){},focus(){}});return nodes.get(s);};
+const context=vm.createContext({console,URL,Intl,location:{hash:"#/"},localStorage:{getItem(){return null;},setItem(){}},document:{documentElement:{},querySelector:get,querySelectorAll:()=>[]},window:{addEventListener(){},scrollTo(){}},fetch:()=>new Promise(()=>{})});
+vm.runInContext(fs.readFileSync(path.join(root,"assets/app.js"),"utf8"),context);
+context.fixture=data;
+const run=s=>vm.runInContext(s,context);
+run("data=fixture;render()");
+assert.equal(data.projects.length,14);
+assert.equal(new Set(data.projects.map(p=>p.id)).size,data.projects.length);
+assert.equal((get("#content").innerHTML.match(/class="project-card"/g)||[]).length,6);
+for(const lang of ["it","en"]){
+ run("lang="+JSON.stringify(lang));
+ for(const page of ["catalog","projects","news","tools","guides"]){
+  run("location.hash='#/"+page+"';render()");
+  assert.match(get("#content").innerHTML,/<h1>/);
+ }
+ for(const p of data.projects){
+  run("location.hash="+JSON.stringify("#/project/"+p.id)+";render()");
+  assert.match(get("#content").innerHTML,/<h1>/);
+  assert.match(get("#content").innerHTML,new RegExp(lang==="it"?"Nessuna patch pubblicata":"No patch has been released"));
+  assert.doesNotMatch(get("#content").innerHTML,/href="https:\/\/mega/);
+ }
+}
+run("location.hash='#/catalog';filters.catalog.q='Devilman';render()");
+assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,1);
+run("filters.catalog.q='';filters.catalog.language='FR';filterResults('catalog')");
+assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,1);
+run("filters.catalog.language='all';filters.catalog.status='released';filterResults('catalog')");
+assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,0);
+assert.equal(run("mega('javascript:alert(1)')"),null);
+assert.equal(run("mega('https://mega.nz.evil.test/file/x')"),null);
+assert.equal(run("safeImage('assets/images/../bad.webp')"),null);
+assert.equal(run("escape('<img>')"),"&lt;img&gt;");
+run("location.hash='#/project/unknown';render()");
+assert.match(get("#content").innerHTML,/Page not found/);
+console.log("PASS: site rendering, all project pages in both languages, filters, empty downloads and unsafe-link rejection.");

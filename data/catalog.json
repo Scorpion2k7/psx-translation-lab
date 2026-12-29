@@ -1,0 +1,340 @@
+{
+  "projects": [
+    {
+      "id": "aconcagua",
+      "title": "Aconcagua",
+      "languages": [
+        "IT"
+      ],
+      "serial": null,
+      "status": "development",
+      "summary": {
+        "it": "Dialoghi, font e sottotitoli dei filmati.",
+        "en": "Dialogue, fonts and video subtitles."
+      },
+      "color": "#e7a65a",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "devilman",
+      "title": "Devilman",
+      "languages": [
+        "IT"
+      ],
+      "serial": "SLPS-02275",
+      "status": "development",
+      "summary": {
+        "it": "Sottotitoli delle voci e miglioramenti ai controlli analogici.",
+        "en": "Voice subtitles and analog control improvements."
+      },
+      "color": "#e36a77",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "robin-lloyd",
+      "title": "Robin Lloyd no Bouken",
+      "languages": [
+        "IT"
+      ],
+      "serial": "SLPS-02501",
+      "status": "development",
+      "summary": {
+        "it": "Dialoghi con font a larghezza variabile e gestione delle scelte.",
+        "en": "Dialogue with variable-width fonts and choice handling."
+      },
+      "color": "#7dd4b5",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "love-destroy",
+      "title": "Love & Destroy",
+      "languages": [
+        "IT"
+      ],
+      "serial": "SCPS-10124",
+      "status": "development",
+      "summary": {
+        "it": "Sottotitoli per l'audio XA e revisione del sistema di visualizzazione.",
+        "en": "XA audio subtitles and improvements to the subtitle renderer."
+      },
+      "color": "#f48bc3",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "geppy-x",
+      "title": "Geppy-X",
+      "languages": [
+        "IT",
+        "EN",
+        "FR",
+        "DE",
+        "ES"
+      ],
+      "serial": "SLPS-01995",
+      "status": "development",
+      "summary": {
+        "it": "Progetto multilingua con motore sottotitoli condiviso.",
+        "en": "Multilingual project with a shared subtitle engine."
+      },
+      "color": "#72a5fa",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "speed-power-gunbike",
+      "title": "Speed Power Gunbike",
+      "languages": [
+        "IT"
+      ],
+      "serial": null,
+      "status": "development",
+      "summary": {
+        "it": "Traduzione e adattamento dei sottotitoli per l'audio XA.",
+        "en": "Translation and adaptation of XA audio subtitles."
+      },
+      "color": "#f4cb70",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "suzuki-bakuhatsu",
+      "title": "Suzuki Bakuhatsu",
+      "languages": [
+        "IT"
+      ],
+      "serial": "SLPM-86513",
+      "status": "development",
+      "summary": {
+        "it": "Traduzione dei testi e adattamento del font dei pannelli.",
+        "en": "Text translation and panel font adaptation."
+      },
+      "color": "#ff9569",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "omiai-commando",
+      "title": "Omiai Commando",
+      "languages": [
+        "IT"
+      ],
+      "serial": null,
+      "status": "development",
+      "summary": {
+        "it": "Traduzione dei dialoghi e sviluppo del font proporzionale.",
+        "en": "Dialogue translation and proportional font development."
+      },
+      "color": "#aa95f7",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "ufo",
+      "title": "UFO: A Day in the Life",
+      "languages": [
+        "IT"
+      ],
+      "serial": null,
+      "status": "development",
+      "summary": {
+        "it": "Traduzione dell'interfaccia e dei dialoghi.",
+        "en": "Interface and dialogue translation."
+      },
+      "color": "#77d5cc",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "stray-sheep",
+      "title": "Stray Sheep: Poe & Merry",
+      "languages": [
+        "IT"
+      ],
+      "serial": null,
+      "status": "development",
+      "summary": {
+        "it": "Traduzione degli script e adattamento del sistema di testo.",
+        "en": "Script translation and text system adaptation."
+      },
+      "color": "#b4ce80",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "ore-no-ryouri",
+      "title": "Ore no Ryouri",
+      "languages": [
+        "IT"
+      ],
+      "serial": null,
+      "status": "development",
+      "summary": {
+        "it": "Traduzione e adattamento della grafica di gioco.",
+        "en": "Translation and adaptation of in-game graphics."
+      },
+      "color": "#eb9d70",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "tsurikichi-sanpei",
+      "title": "Tsurikichi Sanpei",
+      "languages": [
+        "IT"
+      ],
+      "serial": "SLPS-03445",
+      "status": "development",
+      "summary": {
+        "it": "Traduzione dei testi e adattamento del motore di font.",
+        "en": "Text translation and font engine adaptation."
+      },
+      "color": "#6cb9ea",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "boku-no-natsuyasumi",
+      "title": "Boku no Natsuyasumi",
+      "languages": [
+        "IT"
+      ],
+      "serial": null,
+      "status": "development",
+      "summary": {
+        "it": "Adattamento dei font e del sistema di visualizzazione dei dialoghi.",
+        "en": "Font and dialogue renderer adaptation."
+      },
+      "color": "#9ad2a0",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    },
+    {
+      "id": "dragon-ball-z-legends",
+      "title": "Dragon Ball Z Legends",
+      "languages": [
+        "IT"
+      ],
+      "serial": null,
+      "status": "development",
+      "summary": {
+        "it": "Sottotitolazione e adattamento della visualizzazione del testo.",
+        "en": "Subtitling and text rendering adaptation."
+      },
+      "color": "#efb45e",
+      "cover": null,
+      "screenshots": [],
+      "downloads": [],
+      "changelog": []
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-29",
+      "title": {
+        "it": "Nasce PSX Translation Lab",
+        "en": "Introducing PSX Translation Lab"
+      },
+      "body": {
+        "it": "Stiamo preparando un archivio dedicato alle traduzioni amatoriali per PlayStation. Il catalogo raccoglie i progetti in sviluppo; le patch verranno aggiunte alle rispettive schede quando saranno pronte per la distribuzione.",
+        "en": "We are preparing an archive dedicated to fan translations for PlayStation. The catalog brings together projects in development; patches will be added to their respective pages when ready for distribution."
+      }
+    }
+  ],
+  "tools": [
+    {
+      "id": "trainer-studio",
+      "title": "PS1 Trainer Studio",
+      "summary": {
+        "it": "Utility per la creazione di menu iniziali e trainer per PlayStation.",
+        "en": "Utility for creating boot menus and trainers for PlayStation."
+      },
+      "downloads": []
+    },
+    {
+      "id": "gt2-tools",
+      "title": "Gran Turismo 2 Modding Tool",
+      "summary": {
+        "it": "Strumenti di lavoro per la modifica dei dati e dei modelli di Gran Turismo 2.",
+        "en": "Tools for modifying Gran Turismo 2 data and models."
+      },
+      "downloads": []
+    },
+    {
+      "id": "text-tools",
+      "title": "PS1 Text & Graphics Tools",
+      "summary": {
+        "it": "Raccolta in preparazione di strumenti per estrazione, ricostruzione e conversione dei dati.",
+        "en": "A collection in preparation of tools for data extraction, rebuilding and conversion."
+      },
+      "downloads": []
+    }
+  ],
+  "guides": [
+    {
+      "title": {
+        "it": "Prima di applicare una patch",
+        "en": "Before applying a patch"
+      },
+      "steps": {
+        "it": [
+          "Utilizza una copia del gioco originale in tuo possesso.",
+          "Controlla regione, seriale, revisione ed eventuale checksum indicati nella scheda della patch.",
+          "Conserva una copia intatta dell'immagine originale."
+        ],
+        "en": [
+          "Use a copy of the original game you own.",
+          "Check the region, serial, revision and any checksum listed on the patch page.",
+          "Keep an untouched copy of the original image."
+        ]
+      }
+    },
+    {
+      "title": {
+        "it": "Applicare una patch",
+        "en": "Applying a patch"
+      },
+      "steps": {
+        "it": [
+          "Scarica l'archivio della patch dalla scheda del gioco, quando disponibile.",
+          "Estrai l'archivio e segui le istruzioni incluse. Utilizza un programma compatibile con il formato indicato (ad esempio xdelta o PPF).",
+          "Salva il risultato in un nuovo file e verifica che funzioni con un emulatore o una console compatibile."
+        ],
+        "en": [
+          "Download the patch archive from the game's page when available.",
+          "Extract it and follow the included instructions. Use a tool compatible with the specified format (for example xdelta or PPF).",
+          "Save the result to a new file and test it with a compatible emulator or console."
+        ]
+      }
+    }
+  ]
+}
