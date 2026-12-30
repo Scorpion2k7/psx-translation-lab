@@ -33,23 +33,24 @@ run("document.documentElement.dataset={};render()");
 assert.equal(get("#navigation").hidden,true);
 for(const lang of ["it","en"]){
  run("lang="+JSON.stringify(lang));
- for(const page of ["catalog","projects","news","tools","guides"]){
+ for(const page of ["catalog","projects","news","tools"]){
   run("location.hash='#/"+page+"';render()");
   assert.match(get("#content").innerHTML,/<h1>/);
   assert.equal(get("#navigation").hidden,false);
+  assert.doesNotMatch(get("#navigation").innerHTML,/#\/guides/);
+  assert.doesNotMatch(get("#content").innerHTML,/filterLang/);
  }
  for(const p of data.projects){
   run("location.hash="+JSON.stringify("#/project/"+p.id)+";render()");
   assert.match(get("#content").innerHTML,/<h1>/);
   assert.match(get("#content").innerHTML,new RegExp(lang==="it"?"Nessuna patch pubblicata":"No patch has been released"));
+  assert.doesNotMatch(get("#content").innerHTML,/#\/guides/);
   assert.doesNotMatch(get("#content").innerHTML,/href="https:\/\/mega/);
  }
 }
 run("location.hash='#/catalog';filters.catalog.q='Devilman';render()");
 assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,1);
-run("filters.catalog.q='';filters.catalog.language='FR';filterResults('catalog')");
-assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,1);
-run("filters.catalog.language='all';filters.catalog.status='released';filterResults('catalog')");
+run("filters.catalog.q='';filters.catalog.status='released';filterResults('catalog')");
 assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,0);
 assert.equal(run("mega('javascript:alert(1)')"),null);
 assert.equal(run("mega('https://mega.nz.evil.test/file/x')"),null);
@@ -57,4 +58,9 @@ assert.equal(run("safeImage('assets/images/../bad.webp')"),null);
 assert.equal(run("escape('<img>')"),"&lt;img&gt;");
 run("location.hash='#/project/unknown';render()");
 assert.match(get("#content").innerHTML,/Page not found/);
+run("location.hash='#/guides';render()");
+assert.match(get("#content").innerHTML,/Page not found/);
+assert.equal(data.guides,undefined);
+assert.equal(data.projects.filter(p=>p.languages.length>1).length,1);
+assert.equal(data.projects.find(p=>p.languages.length>1).id,"geppy-x");
 console.log("PASS: site rendering, all project pages in both languages, filters, empty downloads and unsafe-link rejection.");

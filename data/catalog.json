@@ -301,43 +301,5 @@
       },
       "downloads": []
     }
-  ],
-  "guides": [
-    {
-      "title": {
-        "it": "Prima di applicare una patch",
-        "en": "Before applying a patch"
-      },
-      "steps": {
-        "it": [
-          "Utilizza una copia del gioco originale in tuo possesso.",
-          "Controlla regione, seriale, revisione ed eventuale checksum indicati nella scheda della patch.",
-          "Conserva una copia intatta dell'immagine originale."
-        ],
-        "en": [
-          "Use a copy of the original game you own.",
-          "Check the region, serial, revision and any checksum listed on the patch page.",
-          "Keep an untouched copy of the original image."
-        ]
-      }
-    },
-    {
-      "title": {
-        "it": "Applicare una patch",
-        "en": "Applying a patch"
-      },
-      "steps": {
-        "it": [
-          "Scarica l'archivio della patch dalla scheda del gioco, quando disponibile.",
-          "Estrai l'archivio e segui le istruzioni incluse. Utilizza un programma compatibile con il formato indicato (ad esempio xdelta o PPF).",
-          "Salva il risultato in un nuovo file e verifica che funzioni con un emulatore o una console compatibile."
-        ],
-        "en": [
-          "Download the patch archive from the game's page when available.",
-          "Extract it and follow the included instructions. Use a tool compatible with the specified format (for example xdelta or PPF).",
-          "Save the result to a new file and test it with a compatible emulator or console."
-        ]
-      }
-    }
   ]
 }

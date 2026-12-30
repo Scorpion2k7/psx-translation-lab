@@ -13,7 +13,7 @@ Dalla cartella del repository: `python -m http.server 8000`, poi aprire http://l
 - `screenshots`: elenco di oggetti {"src":"assets/images/gioco/shot01.webp","alt":{"it":"Descrizione","en":"Description"}}.
 - `downloads`: elenco di oggetti con title bilingue, version, format, notes bilingue e url HTTPS di MEGA. Lasciare l'elenco vuoto finché non esiste un link reale; il sito mostra "Patch disponibile" solo con status released e almeno un link MEGA valido.
 - `changelog` e `news`: oggetti con date (YYYY-MM-DD), title e body bilingui.
-- `tools`: elenco di utility con summary bilingue e downloads; `guides`: titoli e passi in entrambe le lingue.
+- `tools`: elenco di utility con summary bilingue e downloads. Le istruzioni di applicazione saranno incluse negli archivi delle rispettive patch.
 - Nessun archivio o immagine BIN/CUE completa nel sito: soltanto le patch differenziali tramite link esterni.
 
 ## GitHub Pages
@@ -24,9 +24,9 @@ Non è incluso alcun workflow di pubblicazione automatica; l'attivazione di Page
 
 ## Modalità sito in preparazione
 
-Il valore `site.comingSoon` in `data/catalog.json` è impostato a `true`: la homepage pubblica non mostra i link alle sezioni. Le pagine restano accessibili tramite indirizzi diretti come `#/catalog`, `#/news`, `#/tools`, `#/guides` e `#/project/devilman`. Su queste pagine il menu è disponibile per facilitare i test. Non è un sistema di autenticazione: repository, sorgenti e pagine sono pubblici. Il meta tag robots `noindex, nofollow` in `index.html` chiede ai motori di ricerca di non indicizzare il sito durante la preparazione, ma non ne limita l'accesso. Per il lancio pubblico impostare `site.comingSoon` a `false` e rimuovere il meta tag robots.
+Il valore `site.comingSoon` in `data/catalog.json` è impostato a `true`: la homepage pubblica non mostra i link alle sezioni. Le pagine restano accessibili tramite indirizzi diretti come `#/catalog`, `#/news`, `#/tools` e `#/project/devilman`. Su queste pagine il menu è disponibile per facilitare i test. Non è un sistema di autenticazione: repository, sorgenti e pagine sono pubblici. Il meta tag robots `noindex, nofollow` in `index.html` chiede ai motori di ricerca di non indicizzare il sito durante la preparazione, ma non ne limita l'accesso. Per il lancio pubblico impostare `site.comingSoon` a `false` e rimuovere il meta tag robots.
 
-Per evitare versioni miste in cache, aggiornare il parametro `v` di CSS, JS e catalogo quando i file cambiano. In caso di cache della homepage, visitare `?v=20261229-02` o ricaricare forzatamente con Ctrl+F5.
+Per evitare versioni miste in cache, aggiornare il parametro `v` di CSS, JS e catalogo quando i file cambiano. In caso di cache della homepage, visitare `?v=20261230-01` o ricaricare forzatamente con Ctrl+F5.
 
 ## Anteprima di sviluppo
 
