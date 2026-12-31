@@ -12,7 +12,7 @@ vm.runInContext(fs.readFileSync(path.join(root,"assets/app.js"),"utf8"),context)
 context.fixture=data;
 const run=s=>vm.runInContext(s,context);
 run("data=fixture;render()");
-assert.equal(data.projects.length,14);
+assert.equal(data.projects.length,15);
 assert.equal(new Set(data.projects.map(p=>p.id)).size,data.projects.length);
 assert.match(get("#content").innerHTML,/Sito in <span>preparazione/);
 assert.doesNotMatch(get("#content").innerHTML,/<a\s/);
@@ -43,15 +43,24 @@ for(const lang of ["it","en"]){
  for(const p of data.projects){
   run("location.hash="+JSON.stringify("#/project/"+p.id)+";render()");
   assert.match(get("#content").innerHTML,/<h1>/);
-  assert.match(get("#content").innerHTML,new RegExp(lang==="it"?"Nessuna patch pubblicata":"No patch has been released"));
-  assert.doesNotMatch(get("#content").innerHTML,/#\/guides/);
-  assert.doesNotMatch(get("#content").innerHTML,/href="https:\/\/mega/);
+  const html=get("#content").innerHTML;
+  assert.doesNotMatch(html,/#\/guides/);
+  if(p.status==="released"){
+   assert.ok(html.includes(p.downloads[0].url));
+   assert.ok(html.includes(p.cover));
+   assert.ok(html.indexOf('detail-cover')<html.indexOf('detail-info'));
+   assert.ok(html.indexOf('project-downloads')>html.indexOf(lang==="it"?"Screenshot":"Screenshots"));
+  }else{
+   assert.match(html,new RegExp(lang==="it"?"Nessuna patch pubblicata":"No patch has been released"));
+   assert.doesNotMatch(html,/href="https:\/\/mega/);
+  }
  }
 }
 run("location.hash='#/catalog';filters.catalog.q='Devilman';render()");
 assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,1);
 run("filters.catalog.q='';filters.catalog.status='released';filterResults('catalog')");
-assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,0);
+assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,1);
+assert.match(get("#catalog-grid").innerHTML,/Hokuto no Ken/);
 assert.equal(run("mega('javascript:alert(1)')"),null);
 assert.equal(run("mega('https://mega.nz.evil.test/file/x')"),null);
 assert.equal(run("safeImage('assets/images/../bad.webp')"),null);

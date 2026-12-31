@@ -4,6 +4,50 @@
   },
   "projects": [
     {
+      "id": "hokuto-no-ken",
+      "title": "Hokuto no Ken – Seikimatsu Kyuuseishu Densetsu",
+      "languages": [
+        "IT"
+      ],
+      "serial": "SLPS-02993",
+      "status": "released",
+      "summary": {
+        "it": "Patch italiana per il picchiaduro 3D di Kenshiro, tratto da Ken il Guerriero.",
+        "en": "Italian translation patch for Kenshiro’s 3D beat ’em up based on Fist of the North Star."
+      },
+      "description": {
+        "it": "In un mondo post-apocalittico, Kenshiro affronta bande e avversari usando la scuola di Hokuto. Il gioco ripercorre le vicende della serie animata attraverso combattimenti tridimensionali, sequenze narrative e tecniche speciali.",
+        "en": "In a post-apocalyptic world, Kenshiro confronts gangs and rivals using the Hokuto martial arts. The game revisits the animated series through 3D combat, story sequences and special techniques."
+      },
+      "patchDescription": {
+        "it": "Traduzione amatoriale in italiano per la versione giapponese PlayStation (SLPS-02993). La patch è disponibile per il download tramite MEGA; è necessaria una copia originale compatibile del gioco.",
+        "en": "Fan-made Italian translation for the Japanese PlayStation release (SLPS-02993). The patch is available to download via MEGA; a compatible original copy of the game is required."
+      },
+      "region": "NTSC-J",
+      "publisher": "Bandai",
+      "releaseDate": "2000-10-26",
+      "genre": {
+        "it": "Azione / Picchiaduro",
+        "en": "Action / Beat ’em up"
+      },
+      "coverSource": "https://psxdatacenter.com/games/J/H/SLPS-02993.html",
+      "color": "#e5a56a",
+      "cover": "assets/images/hokuto-no-ken/cover.png",
+      "screenshots": [],
+      "downloads": [
+        {
+          "title": {
+            "it": "Patch italiana",
+            "en": "Italian patch"
+          },
+          "url": "https://mega.nz/file/uZkUiTII#qLd4AlDgcNZOLXJFXZmzU3FxbKds1Q0_SLoEy4jgSek",
+          "version": null,
+          "format": null
+        }
+      ],
+      "changelog": []
+    },
+    {
       "id": "aconcagua",
       "title": "Aconcagua",
       "languages": [
