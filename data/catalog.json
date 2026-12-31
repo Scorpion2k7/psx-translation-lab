@@ -1,6 +1,7 @@
 {
   "site": {
-    "comingSoon": true
+    "comingSoon": true,
+    "toolsEnabled": false
   },
   "projects": [
     {
@@ -63,7 +64,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "devilman",
@@ -81,7 +83,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "robin-lloyd",
@@ -99,7 +102,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "love-destroy",
@@ -117,7 +121,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "geppy-x",
@@ -139,7 +144,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "speed-power-gunbike",
@@ -157,7 +163,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "suzuki-bakuhatsu",
@@ -175,7 +182,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "omiai-commando",
@@ -193,7 +201,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "ufo",
@@ -211,7 +220,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "stray-sheep",
@@ -229,7 +239,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "ore-no-ryouri",
@@ -247,7 +258,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "tsurikichi-sanpei",
@@ -265,7 +277,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "boku-no-natsuyasumi",
@@ -283,7 +296,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     },
     {
       "id": "dragon-ball-z-legends",
@@ -301,7 +315,8 @@
       "cover": null,
       "screenshots": [],
       "downloads": [],
-      "changelog": []
+      "changelog": [],
+      "catalogVisible": false
     }
   ],
   "news": [

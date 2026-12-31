@@ -22,24 +22,32 @@ assert.equal(get("#footer-links").hidden,true);
 run("lang='en';render()");
 assert.match(get("#content").innerHTML,/Website <span>coming soon/);
 run("data.site.comingSoon=false;render()");
-assert.equal((get("#content").innerHTML.match(/class="project-card"/g)||[]).length,6);
+assert.equal((get("#content").innerHTML.match(/class="project-card"/g)||[]).length,1);
 assert.equal(get("#navigation").hidden,false);
 assert.equal(get("#footer-links").hidden,false);
 run("data.site.comingSoon=true;render()");
 run("document.documentElement.dataset={preview:'true'};render()");
-assert.equal((get("#content").innerHTML.match(/class="project-card"/g)||[]).length,6);
+assert.equal((get("#content").innerHTML.match(/class="project-card"/g)||[]).length,1);
 assert.equal(get("#navigation").hidden,false);
 run("document.documentElement.dataset={};render()");
 assert.equal(get("#navigation").hidden,true);
 for(const lang of ["it","en"]){
  run("lang="+JSON.stringify(lang));
- for(const page of ["catalog","projects","news","tools"]){
+ for(const page of ["catalog","projects","news"]){
   run("location.hash='#/"+page+"';render()");
   assert.match(get("#content").innerHTML,/<h1>/);
   assert.equal(get("#navigation").hidden,false);
   assert.doesNotMatch(get("#navigation").innerHTML,/#\/guides/);
+  assert.doesNotMatch(get("#navigation").innerHTML,/#\/tools/);
   assert.doesNotMatch(get("#content").innerHTML,/filterLang/);
  }
+ run("location.hash='#/tools';render()");
+ assert.match(get("#content").innerHTML,new RegExp(lang==="it"?"Pagina non trovata":"Page not found"));
+ assert.doesNotMatch(get("#navigation").innerHTML,/#\/tools/);
+ run("data.site.toolsEnabled=true;render()");
+ assert.match(get("#content").innerHTML,/PS1 Trainer Studio/);
+ assert.match(get("#navigation").innerHTML,/#\/tools/);
+ run("data.site.toolsEnabled=false;render()");
  for(const p of data.projects){
   run("location.hash="+JSON.stringify("#/project/"+p.id)+";render()");
   assert.match(get("#content").innerHTML,/<h1>/);
@@ -57,7 +65,14 @@ for(const lang of ["it","en"]){
  }
 }
 run("location.hash='#/catalog';filters.catalog.q='Devilman';render()");
+assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,0);
+run("filters.catalog.q='';filterResults('catalog')");
 assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,1);
+assert.match(get("#catalog-grid").innerHTML,/Hokuto no Ken/);
+run("location.hash='#/projects';render()");
+assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,14);
+assert.match(get("#catalog-grid").innerHTML,/Devilman/);
+run("location.hash='#/catalog';render()");
 run("filters.catalog.q='';filters.catalog.status='released';filterResults('catalog')");
 assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,1);
 assert.match(get("#catalog-grid").innerHTML,/Hokuto no Ken/);
