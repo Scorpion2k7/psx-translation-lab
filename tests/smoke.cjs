@@ -56,6 +56,10 @@ for(const lang of ["it","en"]){
   if(p.status==="released"){
    assert.ok(html.includes(p.downloads[0].url));
    assert.ok(html.includes(p.cover));
+   if(p.id==='hokuto-no-ken'){
+    assert.equal(p.screenshots.length,6);
+    for(const shot of p.screenshots){assert.ok(html.includes('href="'+shot.src+'"'));assert.ok(html.includes('src="'+shot.src+'"'));assert.ok(html.includes(shot.alt[lang]));assert.ok(fs.existsSync(path.join(root,shot.src)));}
+   }
    assert.ok(html.indexOf('detail-cover')<html.indexOf('detail-info'));
    assert.ok(html.indexOf('project-downloads')>html.indexOf(lang==="it"?"Screenshot":"Screenshots"));
   }else{

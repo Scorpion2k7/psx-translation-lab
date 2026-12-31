@@ -34,7 +34,50 @@
       "coverSource": "https://psxdatacenter.com/games/J/H/SLPS-02993.html",
       "color": "#e5a56a",
       "cover": "assets/images/hokuto-no-ken/cover.png",
-      "screenshots": [],
+      "screenshots": [
+        {
+          "src": "assets/images/hokuto-no-ken/screen_1.jpg",
+          "alt": {
+            "it": "Schermata del titolo in italiano",
+            "en": "Italian title screen"
+          }
+        },
+        {
+          "src": "assets/images/hokuto-no-ken/screen_2.jpg",
+          "alt": {
+            "it": "Tecnica speciale con testo tradotto",
+            "en": "Special move with translated text"
+          }
+        },
+        {
+          "src": "assets/images/hokuto-no-ken/screen_3.jpg",
+          "alt": {
+            "it": "Kenshiro con sottotitoli italiani",
+            "en": "Kenshiro with Italian subtitles"
+          }
+        },
+        {
+          "src": "assets/images/hokuto-no-ken/screen_4.jpg",
+          "alt": {
+            "it": "Dialogo sottotitolato in italiano",
+            "en": "Dialogue with Italian subtitles"
+          }
+        },
+        {
+          "src": "assets/images/hokuto-no-ken/screen_5.jpg",
+          "alt": {
+            "it": "Tecnica speciale con nome in italiano",
+            "en": "Special move with Italian name"
+          }
+        },
+        {
+          "src": "assets/images/hokuto-no-ken/screen_6.jpg",
+          "alt": {
+            "it": "Sequenza narrativa con sottotitoli italiani",
+            "en": "Story sequence with Italian subtitles"
+          }
+        }
+      ],
       "downloads": [
         {
           "title": {
