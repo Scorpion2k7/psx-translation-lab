@@ -108,7 +108,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "devilman",
@@ -127,7 +128,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "robin-lloyd",
@@ -146,7 +148,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "love-destroy",
@@ -165,7 +168,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "geppy-x",
@@ -188,7 +192,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "speed-power-gunbike",
@@ -207,7 +212,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "suzuki-bakuhatsu",
@@ -226,7 +232,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "omiai-commando",
@@ -245,7 +252,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "ufo",
@@ -264,7 +272,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "stray-sheep",
@@ -283,7 +292,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "ore-no-ryouri",
@@ -302,7 +312,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "tsurikichi-sanpei",
@@ -321,7 +332,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "boku-no-natsuyasumi",
@@ -340,7 +352,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     },
     {
       "id": "dragon-ball-z-legends",
@@ -359,7 +372,8 @@
       "screenshots": [],
       "downloads": [],
       "changelog": [],
-      "catalogVisible": false
+      "catalogVisible": false,
+      "inProgressVisible": false
     }
   ],
   "news": [
