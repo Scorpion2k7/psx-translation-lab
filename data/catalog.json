@@ -92,6 +92,94 @@
       "changelog": []
     },
     {
+      "id": "pepsiman",
+      "title": "Pepsiman",
+      "serial": "SLPS-01762",
+      "region": "NTSC-J",
+      "publisher": "KID",
+      "releaseDate": "1999-03-04",
+      "genre": {
+        "it": "Azione / Platform",
+        "en": "Action / Platformer"
+      },
+      "color": "#5497ee",
+      "summary": {
+        "it": "Patch italiana per il gioco d'azione 3D con protagonista Pepsiman.",
+        "en": "Italian translation patch for the 3D action game starring Pepsiman."
+      },
+      "description": {
+        "it": "Nei panni della mascotte Pepsiman, il giocatore affronta corse frenetiche attraverso ambientazioni urbane, schivando ostacoli e raccogliendo lattine di Pepsi. Il gioco alterna percorsi a scorrimento, salti e scivolate a sequenze dal tono umoristico.",
+        "en": "Playing as the Pepsi mascot, players race through urban environments, dodging obstacles and collecting Pepsi cans. Fast-paced running, jumping and sliding are combined with humorous sequences."
+      },
+      "coverSource": "https://psxdatacenter.com/games/J/P/SLPS-01762.html",
+      "languages": [
+        "IT"
+      ],
+      "status": "released",
+      "patchDescription": {
+        "it": "Traduzione amatoriale in italiano per la versione giapponese PlayStation (SLPS-01762). La patch è disponibile per il download tramite MEGA; è necessaria una copia originale compatibile del gioco.",
+        "en": "Fan-made Italian translation for the Japanese PlayStation release (SLPS-01762). The patch is available to download via MEGA; a compatible original copy of the game is required."
+      },
+      "cover": "assets/images/pepsiman/cover.png",
+      "screenshots": [],
+      "downloads": [
+        {
+          "title": {
+            "it": "Patch italiana",
+            "en": "Italian patch"
+          },
+          "url": "https://mega.nz/file/IzoVUTRT#fsZaTeteQiR9zJIEkX26hiyzK8znmJj9g8Q-YC0GeQ4",
+          "version": null,
+          "format": null
+        }
+      ],
+      "changelog": []
+    },
+    {
+      "id": "blood-omen",
+      "title": "Blood Omen: Legacy of Kain",
+      "serial": "SLUS-00027",
+      "region": "NTSC-U",
+      "publisher": "Activision / Crystal Dynamics",
+      "releaseDate": "1996-11-14",
+      "genre": {
+        "it": "Gioco di ruolo d'azione",
+        "en": "Action RPG"
+      },
+      "color": "#b45658",
+      "summary": {
+        "it": "Patch italiana per il primo capitolo della saga Legacy of Kain.",
+        "en": "Italian translation patch for the first game in the Legacy of Kain series."
+      },
+      "description": {
+        "it": "Kain, un nobile riportato in vita come vampiro, parte alla ricerca dei responsabili della propria morte. Nel mondo oscuro di Nosgoth, la sua vendetta si intreccia con il destino dei Pilastri. L'avventura combina combattimenti, esplorazione, enigmi, incantesimi e trasformazioni.",
+        "en": "Kain, a nobleman brought back to life as a vampire, sets out to avenge his death. In the dark world of Nosgoth, his revenge becomes intertwined with the fate of the Pillars. The adventure combines combat, exploration, puzzles, spells and transformations."
+      },
+      "coverSource": "https://psxdatacenter.com/games/U/B/SLUS-00027.html",
+      "languages": [
+        "IT"
+      ],
+      "status": "released",
+      "patchDescription": {
+        "it": "Traduzione amatoriale in italiano per la versione nordamericana PlayStation (SLUS-00027). La patch è disponibile per il download tramite MEGA; è necessaria una copia originale compatibile del gioco.",
+        "en": "Fan-made Italian translation for the North American PlayStation release (SLUS-00027). The patch is available to download via MEGA; a compatible original copy of the game is required."
+      },
+      "cover": "assets/images/blood-omen/cover.png",
+      "screenshots": [],
+      "downloads": [
+        {
+          "title": {
+            "it": "Patch italiana",
+            "en": "Italian patch"
+          },
+          "url": "https://mega.nz/file/hn4DBZjL#NW-luM2CGQ6sMu0rBVWzyrR_vLIXJ9WOCM1j4yJJnEM",
+          "version": null,
+          "format": null
+        }
+      ],
+      "changelog": []
+    },
+    {
       "id": "aconcagua",
       "title": "Aconcagua",
       "languages": [
