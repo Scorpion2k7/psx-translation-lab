@@ -363,6 +363,96 @@
       "publicationOrder": 7
     },
     {
+      "id": "tokyo-wakusei-planetokio",
+      "title": "Tokyo Wakusei Planetokio",
+      "serial": "SLPS-02182 / SLPS-02183 / SLPS-02184",
+      "publisher": "Asmik Ace Entertainment",
+      "releaseDate": "1999-08-26",
+      "genre": {
+        "it": "Azione / Avventura / GDR",
+        "en": "Action / Adventure / RPG"
+      },
+      "color": "#f5bf69",
+      "summary": {
+        "it": "Patch italiana per la surreale avventura fantascientifica di Planetokio.",
+        "en": "Italian patch for the surreal science-fiction adventure Planetokio."
+      },
+      "description": {
+        "it": "In una Tokyo futuristica fatta di città sospese, il giovane fattorino Iken si ritrova coinvolto in un'invasione aliena. L'avventura alterna esplorazione, dialoghi, raccolta di oggetti e combattimenti a turni, con l'inconfondibile stile visivo di Osamu Sato. L'edizione originale è distribuita su tre CD.",
+        "en": "In a futuristic Tokyo of floating cities, young delivery boy Iken becomes caught up in an alien invasion. The adventure combines exploration, conversations, item collecting and turn-based battles, with Osamu Sato's distinctive visual style. The original release spans three CDs."
+      },
+      "coverSource": "https://psxdatacenter.com/games/J/T/SLPS-02182.html",
+      "publicationOrder": 8,
+      "region": "NTSC-J",
+      "languages": [
+        "IT"
+      ],
+      "status": "released",
+      "patchDescription": {
+        "it": "Traduzione amatoriale in italiano per la versione giapponese PlayStation. Il download è disponibile tramite una cartella MEGA. È necessaria una copia originale compatibile del gioco.",
+        "en": "Fan-made Italian translation for the Japanese PlayStation release. The download is available through a MEGA folder. A compatible original copy of the game is required."
+      },
+      "cover": "assets/images/tokyo-wakusei-planetokio/cover.png",
+      "screenshots": [],
+      "downloads": [
+        {
+          "title": {
+            "it": "Patch italiana – cartella MEGA",
+            "en": "Italian patch – MEGA folder"
+          },
+          "url": "https://mega.nz/folder/s6ogATIJ#aUfuvmCzyZdnEQ0vfTQFXQ",
+          "version": null,
+          "format": null
+        }
+      ],
+      "changelog": []
+    },
+    {
+      "id": "robin-lloyd",
+      "title": "Robin Lloyd no Bouken",
+      "serial": "SLPS-02501",
+      "publisher": "Gust",
+      "releaseDate": "2000-01-06",
+      "genre": {
+        "it": "Avventura / Azione",
+        "en": "Adventure / Action"
+      },
+      "color": "#7dd4b5",
+      "summary": {
+        "it": "Patch italiana per l'avventura investigativa del giovane detective Robin Lloyd.",
+        "en": "Italian patch for the investigative adventure of young detective Robin Lloyd."
+      },
+      "description": {
+        "it": "Robin Lloyd è un giovane investigatore alle prese con misteriosi casi che lo conducono in luoghi diversi. Il giocatore esplora scenari tridimensionali, interroga i personaggi, raccoglie indizi e utilizza oggetti per risolvere enigmi. L'indagine è intervallata da sequenze d'azione.",
+        "en": "Robin Lloyd is a young detective whose mysterious cases take him to different locations. Players explore 3D environments, question characters, collect clues and use items to solve puzzles, with action sequences interspersed throughout the investigation."
+      },
+      "coverSource": "https://psxdatacenter.com/games/J/R/SLPS-02501.html",
+      "publicationOrder": 9,
+      "region": "NTSC-J",
+      "languages": [
+        "IT"
+      ],
+      "status": "released",
+      "patchDescription": {
+        "it": "Traduzione amatoriale in italiano per la versione giapponese PlayStation. La patch è disponibile per il download tramite MEGA. È necessaria una copia originale compatibile del gioco.",
+        "en": "Fan-made Italian translation for the Japanese PlayStation release. The patch is available to download via MEGA. A compatible original copy of the game is required."
+      },
+      "cover": "assets/images/robin-lloyd/cover.png",
+      "screenshots": [],
+      "downloads": [
+        {
+          "title": {
+            "it": "Patch italiana",
+            "en": "Italian patch"
+          },
+          "url": "https://mega.nz/file/Nng2nI4C#gpzo1wg29OYJsnEG6T-VAS4SO9ZXW4acJiz7kNL0kA0",
+          "version": null,
+          "format": null
+        }
+      ],
+      "changelog": []
+    },
+    {
       "id": "aconcagua",
       "title": "Aconcagua",
       "languages": [
@@ -395,26 +485,6 @@
         "en": "Voice subtitles and analog control improvements."
       },
       "color": "#e36a77",
-      "cover": null,
-      "screenshots": [],
-      "downloads": [],
-      "changelog": [],
-      "catalogVisible": false,
-      "inProgressVisible": false
-    },
-    {
-      "id": "robin-lloyd",
-      "title": "Robin Lloyd no Bouken",
-      "languages": [
-        "IT"
-      ],
-      "serial": "SLPS-02501",
-      "status": "development",
-      "summary": {
-        "it": "Dialoghi con font a larghezza variabile e gestione delle scelte.",
-        "en": "Dialogue with variable-width fonts and choice handling."
-      },
-      "color": "#7dd4b5",
       "cover": null,
       "screenshots": [],
       "downloads": [],

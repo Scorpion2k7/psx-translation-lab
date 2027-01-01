@@ -109,4 +109,4 @@ document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",(
 $("#skip").addEventListener("click",e=>{e.preventDefault();$("#content").focus();});
 window.addEventListener("hashchange",()=>{render();window.scrollTo(0,0);$("#content").focus({preventScroll:true});});
 updateChrome(route()[0]||"home");
-fetch("data/catalog.json?v=20270101-03",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(json=>{data=json;render();}).catch(error=>{console.error(error);if(route()[0] && route()[0]!=="home")$("#content").innerHTML=head(t("error"),t("loadError"));else $("#content").innerHTML=comingSoon();});
+fetch("data/catalog.json?v=20270101-04",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(json=>{data=json;render();}).catch(error=>{console.error(error);if(route()[0] && route()[0]!=="home")$("#content").innerHTML=head(t("error"),t("loadError"));else $("#content").innerHTML=comingSoon();});
