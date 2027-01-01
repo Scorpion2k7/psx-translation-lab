@@ -12,11 +12,11 @@ vm.runInContext(fs.readFileSync(path.join(root,"assets/app.js"),"utf8"),context)
 context.fixture=data;
 const run=s=>vm.runInContext(s,context);
 const cardIds=html=>[...html.matchAll(/class="project-card"[^>]+href="#\/project\/([^"]+)"/g)].map(m=>m[1]);
-const homeOrder=["robin-lloyd","tokyo-wakusei-planetokio","racing-lagoon","dr-slump","yakiniku-bugyou","kaze-no-notam","blood-omen","pepsiman","hokuto-no-ken"];
-const catalogOrder=["blood-omen","dr-slump","hokuto-no-ken","kaze-no-notam","pepsiman","racing-lagoon","robin-lloyd","tokyo-wakusei-planetokio","yakiniku-bugyou"];
+const homeOrder=["devilman","robin-lloyd","tokyo-wakusei-planetokio","racing-lagoon","dr-slump","yakiniku-bugyou","kaze-no-notam","blood-omen","pepsiman","hokuto-no-ken"];
+const catalogOrder=["blood-omen","devilman","dr-slump","hokuto-no-ken","kaze-no-notam","pepsiman","racing-lagoon","robin-lloyd","tokyo-wakusei-planetokio","yakiniku-bugyou"];
 run("data=fixture;render()");
 assert.equal(data.projects.length,22);
-assert.deepEqual(data.projects.filter(p=>p.catalogVisible!==false).map(p=>p.id),['hokuto-no-ken','pepsiman','blood-omen','kaze-no-notam','yakiniku-bugyou','dr-slump','racing-lagoon','tokyo-wakusei-planetokio','robin-lloyd']);
+assert.deepEqual(data.projects.filter(p=>p.catalogVisible!==false).map(p=>p.id),['hokuto-no-ken','pepsiman','blood-omen','kaze-no-notam','yakiniku-bugyou','dr-slump','racing-lagoon','tokyo-wakusei-planetokio','robin-lloyd','devilman']);
 assert.equal(new Set(data.projects.map(p=>p.id)).size,data.projects.length);
 assert.match(get("#content").innerHTML,/Sito in <span>preparazione/);
 assert.doesNotMatch(get("#content").innerHTML,/<a\s/);
@@ -26,13 +26,13 @@ assert.equal(get("#footer-links").hidden,true);
 run("lang='en';render()");
 assert.match(get("#content").innerHTML,/Website <span>coming soon/);
 run("data.site.comingSoon=false;render()");
-assert.equal((get("#content").innerHTML.match(/class="project-card"/g)||[]).length,9);
+assert.equal((get("#content").innerHTML.match(/class="project-card"/g)||[]).length,10);
 assert.deepEqual(cardIds(get("#content").innerHTML),homeOrder);
 assert.equal(get("#navigation").hidden,false);
 assert.equal(get("#footer-links").hidden,false);
 run("data.site.comingSoon=true;render()");
 run("document.documentElement.dataset={preview:'true'};render()");
-assert.equal((get("#content").innerHTML.match(/class="project-card"/g)||[]).length,9);
+assert.equal((get("#content").innerHTML.match(/class="project-card"/g)||[]).length,10);
 assert.deepEqual(cardIds(get("#content").innerHTML),homeOrder);
 assert.equal(get("#navigation").hidden,false);
 run("document.documentElement.dataset={};render()");
@@ -63,7 +63,7 @@ for(const lang of ["it","en"]){
   if(p.status==="released"){
    assert.ok(html.includes(p.downloads[0].url));
    assert.ok(html.includes(p.cover));
-   if(['pepsiman','blood-omen','kaze-no-notam','yakiniku-bugyou','dr-slump','racing-lagoon','tokyo-wakusei-planetokio','robin-lloyd'].includes(p.id)){assert.equal(p.screenshots.length,0);assert.match(html,new RegExp(lang==='it'?'Screenshot non ancora aggiunti':'Screenshots have not been added yet'));}
+   if(['pepsiman','blood-omen','kaze-no-notam','yakiniku-bugyou','dr-slump','racing-lagoon','tokyo-wakusei-planetokio','robin-lloyd','devilman'].includes(p.id)){assert.equal(p.screenshots.length,0);assert.match(html,new RegExp(lang==='it'?'Screenshot non ancora aggiunti':'Screenshots have not been added yet'));}
    if(p.id==='hokuto-no-ken'){
     assert.equal(p.screenshots.length,6);
     for(const shot of p.screenshots){assert.ok(html.includes('href="'+shot.src+'"'));assert.ok(html.includes('src="'+shot.src+'"'));assert.ok(html.includes(shot.alt[lang]));assert.ok(fs.existsSync(path.join(root,shot.src)));}
@@ -77,9 +77,9 @@ for(const lang of ["it","en"]){
  }
 }
 run("location.hash='#/catalog';filters.catalog.q='Devilman';render()");
-assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,0);
+assert.deepEqual(cardIds(get("#catalog-grid").innerHTML),["devilman"]);
 run("filters.catalog.q='';filterResults('catalog')");
-assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,9);
+assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,10);
 assert.deepEqual(cardIds(get("#catalog-grid").innerHTML),catalogOrder);
 assert.match(get("#catalog-grid").innerHTML,/Hokuto no Ken/);
 assert.match(get("#catalog-grid").innerHTML,/Pepsiman/);
@@ -89,13 +89,13 @@ assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[])
 assert.match(get("#catalog-grid").innerHTML,/No work-in-progress projects published yet/);
 run("lang='it';render()");
 assert.match(get("#catalog-grid").innerHTML,/Nessun progetto in corso pubblicato al momento/);
-run("data.projects.find(p=>p.id==='devilman').inProgressVisible=true;render()");
+run("data.projects.find(p=>p.id==='aconcagua').inProgressVisible=true;render()");
 assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,1);
-assert.match(get("#catalog-grid").innerHTML,/Devilman/);
-run("data.projects.find(p=>p.id==='devilman').inProgressVisible=false;lang='en';render()");
+assert.match(get("#catalog-grid").innerHTML,/Aconcagua/);
+run("data.projects.find(p=>p.id==='aconcagua').inProgressVisible=false;lang='en';render()");
 run("location.hash='#/catalog';render()");
 run("filters.catalog.q='';filters.catalog.status='released';filterResults('catalog')");
-assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,9);
+assert.equal((get("#catalog-grid").innerHTML.match(/class="project-card"/g)||[]).length,10);
 assert.deepEqual(cardIds(get("#catalog-grid").innerHTML),catalogOrder);
 assert.match(get("#catalog-grid").innerHTML,/Hokuto no Ken/);
 assert.match(get("#catalog-grid").innerHTML,/Pepsiman/);

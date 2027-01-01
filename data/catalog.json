@@ -453,6 +453,53 @@
       "changelog": []
     },
     {
+      "id": "devilman",
+      "title": "Devilman",
+      "languages": [
+        "IT"
+      ],
+      "serial": "SLPS-02275",
+      "status": "released",
+      "summary": {
+        "it": "Patch italiana per l'avventura horror di Akira Fudo, ispirata all'opera di Go Nagai.",
+        "en": "Italian patch for Akira Fudo's horror adventure inspired by Go Nagai's work."
+      },
+      "color": "#e36a77",
+      "cover": "assets/images/devilman/cover.png",
+      "screenshots": [],
+      "downloads": [
+        {
+          "title": {
+            "it": "Patch italiana",
+            "en": "Italian patch"
+          },
+          "url": "https://mega.nz/file/c2xl2bgB#lLeEIgU6G32EPWd7gfAvPLJGEVLZ16dxtLCo9R05Td0",
+          "version": null,
+          "format": null
+        }
+      ],
+      "changelog": [],
+      "catalogVisible": true,
+      "inProgressVisible": false,
+      "publicationOrder": 10,
+      "region": "NTSC-J",
+      "publisher": "Bandai",
+      "releaseDate": "2000-04-13",
+      "genre": {
+        "it": "Azione / Avventura / Survival horror",
+        "en": "Action / Adventure / Survival horror"
+      },
+      "description": {
+        "it": "Akira Fudo scopre la minaccia dei demoni e, grazie al potere di Amon, assume le sembianze di Devilman. Ispirata all'opera di Go Nagai, l'avventura alterna esplorazione, tensione ed evasione dai nemici a combattimenti tridimensionali contro le creature demoniache.",
+        "en": "Akira Fudo discovers the demonic threat and gains the power of Amon to become Devilman. Inspired by Go Nagai's work, the adventure combines tense exploration and evasion with 3D combat against demonic creatures."
+      },
+      "patchDescription": {
+        "it": "Traduzione amatoriale in italiano per la versione giapponese PlayStation (SLPS-02275). Il progetto comprende anche il lavoro sui sottotitoli delle voci e sui controlli analogici. La patch è disponibile tramite MEGA; è necessaria una copia originale compatibile del gioco.",
+        "en": "Fan-made Italian translation for the Japanese PlayStation release (SLPS-02275). The project also includes work on voice subtitles and analog controls. The patch is available through MEGA; a compatible original copy of the game is required."
+      },
+      "coverSource": "https://psxdatacenter.com/games/J/D/SLPS-02275.html"
+    },
+    {
       "id": "aconcagua",
       "title": "Aconcagua",
       "languages": [
@@ -465,26 +512,6 @@
         "en": "Dialogue, fonts and video subtitles."
       },
       "color": "#e7a65a",
-      "cover": null,
-      "screenshots": [],
-      "downloads": [],
-      "changelog": [],
-      "catalogVisible": false,
-      "inProgressVisible": false
-    },
-    {
-      "id": "devilman",
-      "title": "Devilman",
-      "languages": [
-        "IT"
-      ],
-      "serial": "SLPS-02275",
-      "status": "development",
-      "summary": {
-        "it": "Sottotitoli delle voci e miglioramenti ai controlli analogici.",
-        "en": "Voice subtitles and analog control improvements."
-      },
-      "color": "#e36a77",
       "cover": null,
       "screenshots": [],
       "downloads": [],
