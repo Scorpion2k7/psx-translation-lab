@@ -180,6 +180,182 @@
       "changelog": []
     },
     {
+      "id": "kaze-no-notam",
+      "title": "Kaze no Notam – Notam of Wind",
+      "serial": "SCPS-45111",
+      "publisher": "Sony / Artdink",
+      "releaseDate": "1997-09-11",
+      "genre": {
+        "it": "Simulazione",
+        "en": "Simulation"
+      },
+      "color": "#76b9dd",
+      "summary": {
+        "it": "Patch italiana per il simulatore di volo in mongolfiera di Artdink.",
+        "en": "Italian patch for Artdink's hot-air balloon simulator."
+      },
+      "description": {
+        "it": "Un simulatore di volo in mongolfiera in cui il vento determina la direzione del viaggio. Regolando l'altitudine, il giocatore sfrutta le correnti per esplorare paesaggi immaginari, affrontare prove di precisione o semplicemente godersi il volo.",
+        "en": "A hot-air balloon simulator in which wind determines the direction of travel. Players adjust altitude to find favourable air currents, explore imaginary landscapes, take on precision challenges or simply enjoy the flight."
+      },
+      "coverSource": "https://psxdatacenter.com/games/J/K/SCPS-45111.html",
+      "region": "NTSC-J",
+      "languages": [
+        "IT"
+      ],
+      "status": "released",
+      "patchDescription": {
+        "it": "Traduzione amatoriale in italiano per la versione giapponese PlayStation (SCPS-45111). La patch è disponibile per il download tramite MEGA; è necessaria una copia originale compatibile del gioco.",
+        "en": "Fan-made Italian translation for the Japanese PlayStation release (SCPS-45111). The patch is available to download via MEGA; a compatible original copy of the game is required."
+      },
+      "cover": "assets/images/kaze-no-notam/cover.png",
+      "screenshots": [],
+      "downloads": [
+        {
+          "title": {
+            "it": "Patch italiana",
+            "en": "Italian patch"
+          },
+          "url": "https://mega.nz/file/QjZDzIaZ#tkqDRlSjoBcAgrVuvM5A73y7V4qf7-WUb05T9Mqz3IY",
+          "version": null,
+          "format": null
+        }
+      ],
+      "changelog": []
+    },
+    {
+      "id": "yakiniku-bugyou",
+      "title": "Yakiniku Bugyou",
+      "serial": "SLPS-03209",
+      "publisher": "Media Entertainment",
+      "releaseDate": "2001-05-24",
+      "genre": {
+        "it": "Puzzle / Azione",
+        "en": "Puzzle / Action"
+      },
+      "color": "#e5a56a",
+      "summary": {
+        "it": "Patch italiana per il gioco dedicato alla cucina alla griglia.",
+        "en": "Italian patch for the barbecue cooking game."
+      },
+      "description": {
+        "it": "Un gioco di abilità ambientato in un ristorante di yakiniku. Il giocatore deve gestire la griglia, cuocere gli ingredienti secondo le preferenze dei clienti e servirli al momento giusto, facendo attenzione a non bruciare le pietanze.",
+        "en": "A skill-based game set in a yakiniku restaurant. Players manage the grill, cook ingredients to each customer's preference and serve them at the right moment without burning the food."
+      },
+      "coverSource": "https://psxdatacenter.com/games/J/Y/SLPS-03209.html",
+      "region": "NTSC-J",
+      "languages": [
+        "IT"
+      ],
+      "status": "released",
+      "patchDescription": {
+        "it": "Traduzione amatoriale in italiano per la versione giapponese PlayStation (SLPS-03209). La patch è disponibile per il download tramite MEGA; è necessaria una copia originale compatibile del gioco.",
+        "en": "Fan-made Italian translation for the Japanese PlayStation release (SLPS-03209). The patch is available to download via MEGA; a compatible original copy of the game is required."
+      },
+      "cover": "assets/images/yakiniku-bugyou/cover.png",
+      "screenshots": [],
+      "downloads": [
+        {
+          "title": {
+            "it": "Patch italiana",
+            "en": "Italian patch"
+          },
+          "url": "https://mega.nz/file/J2xCWSQR#PXHTqhhyfVXE9_dO42oMp2Sxdip55XcZnIC_Ec5re0E",
+          "version": null,
+          "format": null
+        }
+      ],
+      "changelog": []
+    },
+    {
+      "id": "dr-slump",
+      "title": "Dr. Slump",
+      "serial": "SLPS-01934",
+      "publisher": "Bandai",
+      "releaseDate": "1999-03-18",
+      "genre": {
+        "it": "Avventura / Azione / Minigiochi",
+        "en": "Adventure / Action / Mini-games"
+      },
+      "color": "#e6cc5a",
+      "summary": {
+        "it": "Patch italiana per l'avventura di Arale nel Villaggio Pinguino.",
+        "en": "Italian patch for Arale's adventure in Penguin Village."
+      },
+      "description": {
+        "it": "Ispirata all'opera di Akira Toriyama, questa avventura tridimensionale segue la vivace robot Arale nel Villaggio Pinguino. Esplorando il paese, incontrando i suoi bizzarri abitanti e raccogliendo oggetti, il giocatore affronta missioni, combattimenti e minigiochi.",
+        "en": "Inspired by Akira Toriyama's work, this 3D adventure follows the energetic robot Arale in Penguin Village. Players explore the town, meet its eccentric residents, collect items and tackle missions, combat and mini-games."
+      },
+      "coverSource": "https://psxdatacenter.com/games/J/D/SLPS-01934.html",
+      "region": "NTSC-J",
+      "languages": [
+        "IT"
+      ],
+      "status": "released",
+      "patchDescription": {
+        "it": "Traduzione amatoriale in italiano per la versione giapponese PlayStation (SLPS-01934). La patch è disponibile per il download tramite MEGA; è necessaria una copia originale compatibile del gioco.",
+        "en": "Fan-made Italian translation for the Japanese PlayStation release (SLPS-01934). The patch is available to download via MEGA; a compatible original copy of the game is required."
+      },
+      "cover": "assets/images/dr-slump/cover.png",
+      "screenshots": [],
+      "downloads": [
+        {
+          "title": {
+            "it": "Patch italiana",
+            "en": "Italian patch"
+          },
+          "url": "https://mega.nz/file/IyBUXbBa#zGgozkNPOvX0mfZ9VMN2FWV45ca8TG1xv34DtDuirjE",
+          "version": null,
+          "format": null
+        }
+      ],
+      "changelog": []
+    },
+    {
+      "id": "racing-lagoon",
+      "title": "Racing Lagoon",
+      "serial": "SLPS-02038",
+      "publisher": "Square",
+      "releaseDate": "1999-06-10",
+      "genre": {
+        "it": "Corse / Gioco di ruolo",
+        "en": "Racing / RPG"
+      },
+      "color": "#7d89bc",
+      "summary": {
+        "it": "Patch italiana per l'originale Racing RPG ambientato a Yokohama.",
+        "en": "Italian patch for the distinctive racing RPG set in Yokohama."
+      },
+      "description": {
+        "it": "Racing Lagoon unisce le corse automobilistiche a una storia da gioco di ruolo. Nei panni di Sho Akasaki, il giocatore esplora la Yokohama notturna, sfida altri piloti e migliora la propria vettura con i componenti ottenuti vincendo le gare.",
+        "en": "Racing Lagoon combines car racing with role-playing storytelling. As Sho Akasaki, players explore Yokohama at night, challenge rival drivers and upgrade their cars with parts earned by winning races."
+      },
+      "coverSource": "https://psxdatacenter.com/games/J/R/SLPS-02038.html",
+      "region": "NTSC-J",
+      "languages": [
+        "IT"
+      ],
+      "status": "released",
+      "patchDescription": {
+        "it": "Traduzione amatoriale in italiano per la versione giapponese PlayStation (SLPS-02038). La patch è disponibile per il download tramite MEGA; è necessaria una copia originale compatibile del gioco.",
+        "en": "Fan-made Italian translation for the Japanese PlayStation release (SLPS-02038). The patch is available to download via MEGA; a compatible original copy of the game is required."
+      },
+      "cover": "assets/images/racing-lagoon/cover.png",
+      "screenshots": [],
+      "downloads": [
+        {
+          "title": {
+            "it": "Patch italiana",
+            "en": "Italian patch"
+          },
+          "url": "https://mega.nz/file/ciBXmBKZ#aQyS7TdB8aXTzAmGqVJBpZQ87LaNqGDMNjFJxKR6B-Y",
+          "version": null,
+          "format": null
+        }
+      ],
+      "changelog": []
+    },
+    {
       "id": "aconcagua",
       "title": "Aconcagua",
       "languages": [
