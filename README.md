@@ -9,6 +9,7 @@ Dalla cartella del repository: `python -m http.server 8000`, poi aprire http://l
 ## Gestione contenuti
 
 - `projects`: una scheda per gioco. `id` univoco, `title`, `languages` (codici IT/EN/FR/DE/ES), `status` (development/released), `serial` (null se non confermato), `summary` bilingue, `color` esadecimale.
+- `publicationOrder`: numero intero progressivo assegnato alla prima pubblicazione di ogni scheda (prossimo numero = massimo esistente + 1). La Home mostra le schede più recenti per prime; Progetti ordina per titolo A–Z. Gli aggiornamenti a schede già pubblicate non modificano questo numero.
 - `cover`: percorso locale es. assets/images/gioco/cover.webp. Lasciare null finché la copertina non è disponibile.
 - `screenshots`: elenco di oggetti {"src":"assets/images/gioco/shot01.webp","alt":{"it":"Descrizione","en":"Description"}}.
 - `downloads`: elenco di oggetti con title bilingue, version, format, notes bilingue e url HTTPS di MEGA. Lasciare l'elenco vuoto finché non esiste un link reale; il sito mostra "Patch disponibile" solo con status released e almeno un link MEGA valido.

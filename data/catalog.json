@@ -89,7 +89,8 @@
           "format": null
         }
       ],
-      "changelog": []
+      "changelog": [],
+      "publicationOrder": 1
     },
     {
       "id": "pepsiman",
@@ -133,7 +134,8 @@
           "format": null
         }
       ],
-      "changelog": []
+      "changelog": [],
+      "publicationOrder": 2
     },
     {
       "id": "blood-omen",
@@ -177,7 +179,8 @@
           "format": null
         }
       ],
-      "changelog": []
+      "changelog": [],
+      "publicationOrder": 3
     },
     {
       "id": "kaze-no-notam",
@@ -221,7 +224,8 @@
           "format": null
         }
       ],
-      "changelog": []
+      "changelog": [],
+      "publicationOrder": 4
     },
     {
       "id": "yakiniku-bugyou",
@@ -265,7 +269,8 @@
           "format": null
         }
       ],
-      "changelog": []
+      "changelog": [],
+      "publicationOrder": 5
     },
     {
       "id": "dr-slump",
@@ -309,7 +314,8 @@
           "format": null
         }
       ],
-      "changelog": []
+      "changelog": [],
+      "publicationOrder": 6
     },
     {
       "id": "racing-lagoon",
@@ -353,7 +359,8 @@
           "format": null
         }
       ],
-      "changelog": []
+      "changelog": [],
+      "publicationOrder": 7
     },
     {
       "id": "aconcagua",

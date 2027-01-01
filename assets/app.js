@@ -35,10 +35,17 @@ function listCards(projects){return projects.length?'<div class="grid">'+project
 function newsItem(n){return '<article class="news-item"><time datetime="'+escape(n.date)+'">'+escape(localizedDate(n.date))+'</time><h3>'+escape(tr(n.title))+'</h3><p>'+escape(tr(n.body))+'</p></article>';}
 function newsList(){return [...data.news].sort((a,b)=>b.date.localeCompare(a.date));}
 function head(title,subtitle){return '<div class="page-head"><h1>'+escape(title)+'</h1><p>'+escape(subtitle)+'</p></div>';}
-function listedProjects(){return data.projects.filter(p=>p.catalogVisible!==false);}
+function listedProjects(order="alphabetical"){
+ const list=data.projects.filter(p=>p.catalogVisible!==false);
+ if(order==="recent"){
+  const max=list.reduce((n,p)=>Math.max(n,Number.isSafeInteger(p.publicationOrder)?p.publicationOrder:0),0);
+  return list.map((p,i)=>({p,order:Number.isSafeInteger(p.publicationOrder)?p.publicationOrder:max+i+1,i})).sort((a,b)=>b.order-a.order||b.i-a.i).map(x=>x.p);
+ }
+ return list.sort((a,b)=>a.title.localeCompare(b.title,lang==="it"?"it":"en",{sensitivity:"base",numeric:true})||a.id.localeCompare(b.id));
+}
 function home(){
  return '<section class="hero"><div class="hero-copy"><div class="kicker">'+t("heroTag")+'</div><h1>'+t("heroTitle")+' <span>'+t("heroAccent")+'</span></h1><p>'+t("heroText")+'</p><div class="buttons"><a class="button primary" href="#/catalog">'+t("browse")+' →</a><a class="button" href="#/news">'+t("updates")+'</a></div></div><div class="hero-art" aria-hidden="true"><div class="disc"><span class="disc-label">PSX LAB</span><span class="disc-label bottom">FAN TRANSLATIONS</span></div></div></section>'+
- '<section class="section"><div class="section-head"><div><h2>'+t("featured")+'</h2><p>'+t("featuredSub")+'</p></div><a href="#/catalog">'+t("all")+' →</a></div>'+listCards(listedProjects())+'</section>'+
+ '<section class="section"><div class="section-head"><div><h2>'+t("featured")+'</h2><p>'+t("featuredSub")+'</p></div><a href="#/catalog">'+t("all")+' →</a></div>'+listCards(listedProjects("recent"))+'</section>'+
  '<section class="section"><div class="section-head"><h2>'+t("updates")+'</h2><a href="#/news">'+t("all")+' →</a></div><div class="stack">'+(newsList().slice(0,2).map(newsItem).join("")||'<p>'+t("noNews")+'</p>')+'</div></section>';
 }
 function option(value,label,selected){return '<option value="'+escape(value)+'"'+(selected===value?" selected":"")+'>'+escape(label)+'</option>';}
@@ -102,4 +109,4 @@ document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",(
 $("#skip").addEventListener("click",e=>{e.preventDefault();$("#content").focus();});
 window.addEventListener("hashchange",()=>{render();window.scrollTo(0,0);$("#content").focus({preventScroll:true});});
 updateChrome(route()[0]||"home");
-fetch("data/catalog.json?v=20270101-02",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(json=>{data=json;render();}).catch(error=>{console.error(error);if(route()[0] && route()[0]!=="home")$("#content").innerHTML=head(t("error"),t("loadError"));else $("#content").innerHTML=comingSoon();});
+fetch("data/catalog.json?v=20270101-03",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(json=>{data=json;render();}).catch(error=>{console.error(error);if(route()[0] && route()[0]!=="home")$("#content").innerHTML=head(t("error"),t("loadError"));else $("#content").innerHTML=comingSoon();});
